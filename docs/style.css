@@ -218,3 +218,8 @@ body:not(.home) .card .actions + p { margin: 12px 0 0; }
 
 /* Browser logo inside a store button */
 .btn .logo { width: 20px; height: 20px; flex: none; }
+
+/* Wordmark: PLOT ARMOR in Orbitron, stored on this site */
+@font-face { font-family: "Orbitron"; src: url("/fonts/orbitron.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+body .brand.brand { font-family: "Orbitron", system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 900; text-transform: uppercase; letter-spacing: 0.02em; font-size: 16px; }
+.brand .wm b { font-weight: inherit; color: #FF6A1A; }
